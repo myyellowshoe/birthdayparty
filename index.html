@@ -4,6 +4,25 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Oakley's Pokémon Doughnut Birthday Party!</title>
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Oakley's Pokémon Doughnut Birthday Party!" />
+    <meta property="og:description" content="Come celebrate Oakley turning 5! 🎂 Saturday, May 9th · 2–4pm · 299 Ivy Glen Circle, Avondale Estates 30002 · RSVP: (740) 407-0493" />
+    <meta property="og:image" content="https://myyellowshoe.github.io/birthdayparty/poster-image.png" />
+    <meta property="og:image:width" content="1080" />
+    <meta property="og:image:height" content="1350" />
+    <meta property="og:url" content="https://myyellowshoe.github.io/birthdayparty/" />
+    <meta property="og:type" content="website" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Oakley's Pokémon Doughnut Birthday Party!" />
+    <meta name="twitter:description" content="Come celebrate Oakley turning 5! 🎂 Saturday, May 9th · 2–4pm · 299 Ivy Glen Circle, Avondale Estates 30002 · RSVP: (740) 407-0493" />
+    <meta name="twitter:image" content="https://myyellowshoe.github.io/birthdayparty/poster-image.png" />
+
+    <!-- General meta -->
+    <meta name="description" content="You're invited to Oakley's Pokémon Doughnut Birthday Party! Saturday, May 9th, 2–4pm. Sweet treats, fun & games, good friends, and lots of doughnuts!" />
+
     <link
       href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;700;900&display=swap"
       rel="stylesheet"
@@ -204,21 +223,12 @@
       }
 
       .form-placeholder {
-        padding: 50px 30px;
+        padding: 0;
         text-align: center;
-        background: linear-gradient(135deg, #f8f9ff, #fff0f8);
       }
-      .form-placeholder .pokeball-spin {
-        width: 60px;
-        height: 60px;
-        margin: 0 auto 16px;
-        animation: spin 2s linear infinite;
-      }
-      .form-placeholder p {
-        color: #888;
-        font-size: 0.9rem;
-        line-height: 1.6;
-        font-style: italic;
+      .form-placeholder img {
+        width: 100%;
+        display: block;
       }
 
       .footer {
@@ -356,16 +366,7 @@
         </div>
         <div class="form-container">
           <div class="form-placeholder" id="placeholder">
-            <img
-              class="pokeball-spin"
-              src="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20100%20100%27%3E%0A%20%20%3Ccircle%20cx%3D%2750%27%20cy%3D%2750%27%20r%3D%2748%27%20fill%3D%27white%27%20stroke%3D%27%23111%27%20stroke-width%3D%274%27/%3E%0A%20%20%3Cpath%20d%3D%27M2%2050%20Q2%202%2050%202%20Q98%202%2098%2050Z%27%20fill%3D%27%23e53935%27/%3E%0A%20%20%3Crect%20x%3D%272%27%20y%3D%2746%27%20width%3D%2796%27%20height%3D%278%27%20fill%3D%27%23111%27/%3E%0A%20%20%3Ccircle%20cx%3D%2750%27%20cy%3D%2750%27%20r%3D%2714%27%20fill%3D%27white%27%20stroke%3D%27%23111%27%20stroke-width%3D%274%27/%3E%0A%20%20%3Ccircle%20cx%3D%2750%27%20cy%3D%2750%27%20r%3D%277%27%20fill%3D%27%23f5f5f5%27%20stroke%3D%27%23aaa%27%20stroke-width%3D%271%27/%3E%0A%3C/svg%3E"
-              alt="pokeball"
-            />
-            <p>
-              <strong>Google Form goes here!</strong><br /><br />
-              Replace <code>YOUR_GOOGLE_FORM_EMBED_URL</code> in the HTML<br />
-              with your actual Google Form embed link.
-            </p>
+            <img src="poster-image.png" alt="Loading RSVP form…" />
           </div>
           <iframe
             id="rsvp-form"
